@@ -42,9 +42,9 @@ Limit who may contribute, or how much, regardless of what a pull request contain
 
 ## Gate the pull request
 
-GitHub Actions and Apps that score, label, comment on or close pull requests. **None of these run the contributed code.** A polished pull request with a broken change gets through.
+GitHub Actions and Apps that score, label, comment on or close pull requests. **None of these run the contributed code.** A polished pull request with a broken change gets through. Since 2 Dec 2026, GitHub [blocks `pull_request_target` by default in public repositories](https://blog.github.com/changelog/2026-11-02-pull_request_target-blocked-by-default-december-2/). Gates that use it stop running until you allow the event in an Actions policy.
 
-- [anti-slop](https://github.com/peakoss/anti-slop) - 34 configurable checks on branch, title, description, template, commits, files, account signals and history. Closes after a failure threshold. Born at Coolify. Runs on `pull_request_target`. No commits since Apr 2026.
+- [anti-slop](https://github.com/peakoss/anti-slop) - 33 configurable checks on branch, title, description, template, commits, files, account signals and history. Closes after a failure threshold. Born at Coolify. Runs on `pull_request_target`, so it has to be explicitly allowed since Dec 2026.
 - [fairpr](https://github.com/fairpr/fairpr) - Checks a pull request against the repo's contribution policy (AI disclosure, linked issue, size, tests). A contributor-side CLI writes a fingerprinted "proof" into the description. The proof records that the contributor ran the tests locally; CI does not re-run them.
 - [effortgate](https://github.com/Abdalkaderdev/effortgate) - Scores pull requests and issues on evidence (description, linked issue, tests touched, size) and red flags (contradicts the diff, references missing files). Deliberately doesn't try to detect AI. Never runs pull request code.
 - [deslop-kitten](https://github.com/dorcha-inc/deslop-kitten) - A free Action that flags likely slop pull requests from diff and metadata signals. No LLM, no API key.
