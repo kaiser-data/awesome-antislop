@@ -1,4 +1,4 @@
-# Awesome Slop Protection [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome Antislop [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > Defending open-source maintainers' review time against low-effort, AI-generated contributions.
 
