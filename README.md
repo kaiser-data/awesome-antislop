@@ -1,6 +1,6 @@
 # Awesome Slop Protection [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> Tools, controls and research that help open-source maintainers keep low-effort, AI-generated contributions from eating their review time.
+> Defending open-source maintainers' review time against low-effort, AI-generated contributions.
 
 Every entry says what it does **and what it doesn't do**. Most slop defenses judge the surface of a contribution (text, metadata, the account). Fewer check whether the change actually works. Knowing which is which is the point of this list.
 
@@ -107,7 +107,7 @@ Rules and tools on the writer's side. They only help with contributors who choos
 
 ## Clean up after
 
-- [slop-issue-unlink-action](https://github.com/JoshuaKGoldberg/slop-issue-unlink-action) - Unlinks issues from closed, unmerged slop pull requests, so the issue doesn't look taken.
+- [slop-issue-unlink-action](https://github.com/JoshuaKGoldberg/slop-issue-unlink-action) - Unlinks issues from closed, unmerged slop pull requests, so the issue doesn't look taken. Never runs pull request code, but triggers on `pull_request_target`, so it has to be explicitly allowed since Dec 2026.
 
 ## Research and reporting
 
