@@ -89,6 +89,7 @@ Static analyzers for patterns AI writes and humans rarely do. Useful inside a pu
 - [agent-sh/deslop](https://github.com/agent-sh/deslop) - Rates findings by certainty and auto-fixes the high-certainty ones with minimal diffs. No license file.
 - [slopguards](https://pypi.org/project/slopguards/) - Python CLI that finds duplicated helpers and placeholder bodies. Keeps a baseline of old findings and includes a Claude Code hook.
 - [AI-SLOP Detector](https://github.com/flamehaven01/AI-SLOP-Detector) - Finds code that looks finished but hides stubs, swallowed errors and unread inputs in Python, JS/TS, Go and Rust. Local only, with a CI gate and a VS Code extension.
+- [impeccable](https://github.com/pbakaus/impeccable) - Design anti-slop for front-end code: 62 deterministic rules (gradient defaults, nested cards, cramped padding, skipped headings) with SARIF output, so CI reports only findings new in a pull request. Its agent side runs separate passes such as `critique`, `audit`, `polish` and `harden`, each on one narrow target, which catches more detail than a single pass over the whole page. Judges how the UI looks and is built, not whether the feature works.
 - [slopscore](https://pypi.org/project/slopscore/) - A small scoring package.
 - [ai-slopcheck](https://pypi.org/project/ai-slopcheck/) - A small scoring package.
 
@@ -97,6 +98,9 @@ Static analyzers for patterns AI writes and humans rarely do. Useful inside a pu
 Rules and tools on the writer's side. They only help with contributors who choose to use them. Drive-by contributors won't.
 
 - [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) - Agent rules that filter generic AI output in UI, text and code.
+- [hallmark](https://github.com/Nutlope/hallmark) - Design skill that lints its own page at eight widths in a real browser against known AI-slop patterns, then has a fresh-context subagent review it. Gates come in tiers, from a floor that never ships to defaults a build may overrule with a reason. Produces self-contained pages, so it helps less inside an existing app.
+- [taste-skill](https://github.com/Leonxlnx/taste-skill) - Design skill for company websites: deals palette, type and layout, then a checker renders the page in headless Chrome at five widths and a finish gate runs as a Stop hook. Aimed at marketing sites, not app screens.
+- [unprompted](https://github.com/mocasus/unprompted) - Makes the agent commit to a design direction, then checks the result against 67 checks: 25 automated, plus 42 that need evidence such as screenshots or keyboard proof. Unverified evidence gives `INCOMPLETE`, not `PASS`. Has a CI `--gate` mode. Early (Nov 2026).
 - [chameleon](https://github.com/crisnahine/chameleon) - Works out a repo's conventions and feeds them into AI-generated code.
 - [Desloppify](https://github.com/peteromallet/desloppify) - An agent harness that finds dead code, duplication and weak abstractions, then works through a prioritized fix loop.
 - [cdrcthv/deslop](https://github.com/cdrcthv/deslop) - An agent skill for small, reviewable pull requests: no giant diffs, no rewritten helpers, no essay comments.
