@@ -75,7 +75,7 @@ Run the tests: the new tests should fail without the change and pass with it (re
 
 ## Lint the code
 
-Static analyzers for patterns AI writes and humans rarely do. Useful inside a pull request gate or in your own agent loop.
+Linters and detectors for patterns AI writes and humans rarely do, in source code or the rendered page. Useful inside a pull request gate or in your own agent loop.
 
 - [dmmulroy/anti-slop](https://github.com/dmmulroy/anti-slop) - Opinionated Oxlint rules that reject low-evidence TypeScript and JavaScript patterns.
 - [eslint-plugin-slop](https://github.com/antfu/eslint-plugin-slop) - ESLint rules for AI code slop. Inspects recent changes by default.
@@ -85,8 +85,8 @@ Static analyzers for patterns AI writes and humans rarely do. Useful inside a pu
 - [grain](https://github.com/mmartoccia/grain) - Anti-slop linter whose JSON output doubles as a work queue for an agent to fix.
 - [slop-scan](https://github.com/modem-dev/slop-scan) - Scans a repository for AI code-slop patterns.
 - [KarpeSlop](https://github.com/CodeDeficient/KarpeSlop) - TypeScript and JavaScript linter for imports that don't exist, missing packages and similar mistakes AI tools leave.
-- [dabit3/deslop](https://github.com/dabit3/deslop) - Scans Git diffs for AI-generated code patterns and gives a slop score for CI. No license file.
-- [agent-sh/deslop](https://github.com/agent-sh/deslop) - Rates findings by certainty and auto-fixes the high-certainty ones with minimal diffs. No license file.
+- [dabit3/deslop](https://github.com/dabit3/deslop) - Scans Git diffs for AI-generated code patterns and gives a slop score for CI. MIT in `package.json`, but no LICENSE file.
+- [agent-sh/deslop](https://github.com/agent-sh/deslop) - Rates findings by certainty and auto-fixes the high-certainty ones with minimal diffs. MIT in `package.json`, but no LICENSE file.
 - [slopguards](https://pypi.org/project/slopguards/) - Python CLI that finds duplicated helpers and placeholder bodies. Keeps a baseline of old findings and includes a Claude Code hook.
 - [AI-SLOP Detector](https://github.com/flamehaven01/AI-SLOP-Detector) - Finds code that looks finished but hides stubs, swallowed errors and unread inputs in Python, JS/TS, Go and Rust. Local only, with a CI gate and a VS Code extension.
 - [impeccable](https://github.com/pbakaus/impeccable) - Front-end detector with 62 deterministic rules (purple-to-blue gradients, nested cards, cramped padding, skipped headings) and no LLM. Upload its SARIF log to GitHub code scanning to fail only on findings new in a pull request; the CLI alone fails on every finding. A source scan skips rules that need a rendered page. The optional agent skill adds named passes such as `critique`, `audit`, `polish` and `harden`, best run on one narrow target at a time. Judges how the UI looks, not whether the feature works.
