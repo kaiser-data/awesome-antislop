@@ -38,7 +38,7 @@ Limit who may contribute, or how much, regardless of what a pull request contain
 - [vouch](https://github.com/mitchellh/vouch) - Explicit trust lists: only people someone has vouched for may take part. Judges the person, not the change, so good newcomers have to find a sponsor first.
 - [contributor-trust-action](https://github.com/Open-Source-Bazaar/contributor-trust-action) - Flags likely automated accounts on pull requests, issues and comments from public profile and activity data. Deliberately ignores writing style and doesn't treat AI disclosure as misconduct.
 - [firstlook](https://github.com/getagentseal/firstlook) - Posts a trust summary on each pull request: account age, history, signed commits, and whether security-critical files are touched. Informs, doesn't block.
-- [voight-kampff-test](https://github.com/MatteoGabriele/voight-kampff-test) - A library that spots automation patterns in GitHub accounts. The engine behind several agent-detection Actions.
+- [identity](https://github.com/unveil-project/identity) - A library that scores account activity as organic, mixed or automation; the engine behind AgentScan. Indicators, not verdicts. Ships a GitHub provider only.
 
 ## Gate the pull request
 
@@ -51,7 +51,6 @@ GitHub Actions and Apps that score, label, comment on or close pull requests. **
 - [slopguard (zaynabtauqeer)](https://github.com/zaynabtauqeer/slopguard) - Evidence-based triage with a 0–100 score, a suggested label and a ready-to-post reply. No LLM calls. A hackathon project.
 - [PR Slop Gate](https://github.com/marketplace/actions/pr-slop-gate) - Diff heuristics plus an optional LLM grader. Labels and comments; closing is off by default. An LLM judging LLM output.
 - [PR-Sentry](https://dev.to/ebuodinde/i-built-a-github-action-to-stop-ai-generated-prs-before-they-reach-my-queue-40bj) - Flags AI-written pull request text without calling an LLM. Detects style, not bad work, so good AI-assisted pull requests can be flagged.
-- [pr_guard](https://github.com/YM2132/PR_guard) - An LLM-based Action against low-quality contributions. No commits since Dec 2025.
 - [SlopGuard App](https://braindetox.kr/en/posts/slopguard_ai_slop_pr_github_2026.html) - A GitHub App that scores pull requests and issues and quarantines them rather than closing them.
 - [Slop Stopper](https://github.com/apps/slop-stopper) - A GitHub App slop filter for pull requests.
 - [CodeRabbit slop detection](https://docs.coderabbit.ai/pr-reviews/slop-detection) - A slop-detection feature inside a commercial AI code-review bot. Closed source.
@@ -107,7 +106,6 @@ Rules and tools on the writer's side. They only help with contributors who choos
 - [deslop-GPT](https://github.com/MrZoyo/deslop-GPT) - A deletion-first agent skill that removes test bloat, "verification theater" and speculative fallbacks while keeping behaviour.
 - [stop-slop](https://github.com/hardikpandya/stop-slop) - A skill file that removes AI tells from prose, such as pull request descriptions.
 - [no-ai-slop](https://github.com/petergyang/no-ai-slop) - Removes 20+ AI writing patterns from any text.
-- [heretic](https://github.com/p-e-w/heretic) - Modifies a language model without training to suppress slop and sycophancy.
 
 ## Clean up after
 

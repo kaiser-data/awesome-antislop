@@ -1,0 +1,20 @@
+name: Lint
+
+on:
+  pull_request:
+    paths: [README.md, CONTRIBUTING.md, .github/**]
+  push:
+    branches: [main]
+    paths: [README.md]
+
+permissions:
+  contents: read
+
+jobs:
+  awesome-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: npx -y awesome-lint README.md
