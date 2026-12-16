@@ -8,7 +8,7 @@ Thanks for helping maintainers keep their review time.
 - Format: `- [Name](link) - What it does. What it doesn't do.` Start with a capital letter and end with a period.
 - **Say what it doesn't do.** "Doesn't run the code", "judges style, not correctness", "closed source" and "no commits since …" are useful facts, not criticism.
 - Link to the source repo, or the official page for closed tools. No affiliate or tracking links.
-- The tool must be public and do what the entry says. Self-promotion is fine if you're honest about limits.
+- The tool must be public, licensed, not archived, and do what the entry says. A license declared only in `package.json` or similar is fine if the entry says so. Self-promotion is fine if you're honest about limits.
 
 ## Removing an entry
 
